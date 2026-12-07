@@ -2197,41 +2197,8 @@
             <h2>The blessed celebrations</h2>
             <p>We would love to see you at each one.</p>
 
-            <div class="glass ev evt sl-l"><div class="ico"><svg viewBox="0 0 40 40" fill="none" stroke="#9E1B32" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="20" cy="27" r="9" stroke="#B89B63"/><path d="M14.5 12.5l3-4.5h5l3 4.5-5.5 7z" fill="#F7D6DC"/><path d="M14.5 12.5h11" /></svg></div>
-                <p class="when"><b>EVENT 1</b><span>SUNDAY · 17 JANUARY 2027</span></p>
-                <h3>Engagement</h3>
-                <p class="sub">An evening in black &amp; gold</p>
-                <div class="rule"></div>
-                <ul>
-                    <li>Night</li>
-                    <li>Tivoli Garden, New Delhi</li>
-                    <li>Dress code: Black &amp; Gold</li>
-                    <li class="swr"><i class="sw" style="background:#111"></i><i class="sw"
-                            style="background:linear-gradient(135deg,#E6D3A3,#B89B63,#8E7440)"></i></li>
-                </ul>
-                <div class="btns"><a class="b" target="_blank" rel="noopener"
-                        href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Engagement%20-%20Harshit%20%26%20Arushi&location=Tivoli%20Garden%2C%20Main%20G.T.%20Karnal%20Road%2C%20Jindpur%2C%20New%20Delhi%20110036&ctz=Asia%2FKolkata&dates=20270117T200000/20270117T230000">ADD
-                        TO CALENDAR</a></div>
-            </div>
-
-            <div class="glass ev evt sl-r"><div class="ico"><svg viewBox="0 0 40 40" fill="#F2B84B" stroke="#B8862F" stroke-width="1"><g><ellipse cx="20" cy="9.5" rx="3.6" ry="7"/><ellipse cx="20" cy="9.5" rx="3.6" ry="7" transform="rotate(45 20 20)"/><ellipse cx="20" cy="9.5" rx="3.6" ry="7" transform="rotate(90 20 20)"/><ellipse cx="20" cy="9.5" rx="3.6" ry="7" transform="rotate(135 20 20)"/><ellipse cx="20" cy="9.5" rx="3.6" ry="7" transform="rotate(180 20 20)"/><ellipse cx="20" cy="9.5" rx="3.6" ry="7" transform="rotate(225 20 20)"/><ellipse cx="20" cy="9.5" rx="3.6" ry="7" transform="rotate(270 20 20)"/><ellipse cx="20" cy="9.5" rx="3.6" ry="7" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="4.2" fill="#C97A12" stroke="none"/></svg></div>
-                <p class="when"><b>EVENT 2</b><span>MONDAY · 18 JANUARY 2027</span></p>
-                <h3>Haldi</h3>
-                <p class="sub">Turmeric, marigolds and laughter</p>
-                <div class="rule"></div>
-                <ul>
-                    <li>Morning</li>
-                    <li>Tivoli Garden, New Delhi</li>
-                    <li><i class="sw" style="background:#BFDDF2"></i>Groom's side: light blue</li>
-                    <li><i class="sw" style="background:#F6C9D6"></i>Bride's side: light pink</li>
-                </ul>
-                <div class="btns"><a class="b" target="_blank" rel="noopener"
-                        href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Haldi%20-%20Harshit%20%26%20Arushi&location=Tivoli%20Garden%2C%20Main%20G.T.%20Karnal%20Road%2C%20Jindpur%2C%20New%20Delhi%20110036&ctz=Asia%2FKolkata&dates=20270118T100000/20270118T130000">ADD
-                        TO CALENDAR</a></div>
-            </div>
-
             <div class="glass ev evt sl-l"><div class="ico"><svg viewBox="0 0 40 40" fill="#C23A52" stroke="#8E1A2E" stroke-width="1.4" stroke-linejoin="round"><path d="M20 33C8 24 6 16 11 11.5c3.5-3 7.5-1.5 9 1.5 1.5-3 5.5-4.5 9-1.5 5 4.5 3 12.5-9 21.5z"/><path d="M20 3.5c1.6 2 1.6 3.8 0 5.2-1.6-1.4-1.6-3.2 0-5.2z" fill="#F2B84B" stroke="#B8862F"/></svg></div>
-                <p class="when"><b>EVENT 3</b><span>MONDAY · 18 JANUARY 2027</span></p>
+                <p class="when"><b>EVENT 1</b><span>MONDAY · 18 JANUARY 2027</span></p>
                 <h3>Wedding</h3>
                 <p class="sub">Blessings under the stars</p>
                 <div class="rule"></div>
@@ -2382,7 +2349,7 @@
             paint(); addEventListener('resize', function () { if (!done) paint() });
             /* paged scrolls: tap for next */
             var L = document.querySelector('.letter'), E0 = L.querySelector('.ev').parentNode, E = E0.querySelectorAll(':scope>.ev'), ref = E0;
-            for (var k2 = 1; k2 < 3; k2++) { var ns = document.createElement('section'); ns.innerHTML = '<p class="sub">Celebrations</p>'; ns.appendChild(E[k2]); ref.parentNode.insertBefore(ns, ref.nextSibling); ref = ns }
+            for (var k2 = 1; k2 < E.length; k2++) { var ns = document.createElement('section'); ns.innerHTML = '<p class="sub">Celebrations</p>'; ns.appendChild(E[k2]); ref.parentNode.insertBefore(ns, ref.nextSibling); ref = ns }
             var P = [].filter.call(L.children, function (e) { return e.tagName === 'SECTION' || e.tagName === 'FOOTER' }), D = document.getElementById('dots'), HT = document.getElementById('hint'), cur = -1, sx = 0, sy = 0;
             var vp = document.createElement('div'); vp.className = 'vp';
             for (var z = 0; z < P.length; z++)D.appendChild(document.createElement('b'));
